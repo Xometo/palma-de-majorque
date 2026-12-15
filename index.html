@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bienvenue sur le site dédié à Palma de Majorque">
+  <meta name="author" content="Pawlowski Martin">
+  <meta name="keywords" content="Palma, Majorque, tourisme, histoire, gastronomie, album, quizz, contact">
+  <title>Accueil - Palma de Majorque</title>
+  <link rel="stylesheet" href="style/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Expletus+Sans:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <section class="home">
+    <h2 class="visually-hidden">Page d'accueil</h2>
+    <div class="main-container">
+
+      <!-- En-tête du site : logo à gauche, menu de navigation au centre, icône menu responsive à droite -->
+      <header class="header-home">
+        <div class="header-left">
+          <img src="img/logo.png" alt="Logo Palma" class="logo" />
+        </div>
+        <nav class="nav-bar">
+          <a href="index.html">ACCUEIL</a>
+          <div class="dropdown">
+            <button class="dropbtn">VILLE</button>
+            <div class="dropdown-content">
+              <a href="pages/histoire.html">Histoire</a>
+              <a href="pages/tourisme.html">Tourisme</a>
+              <a href="pages/carte.html">Carte</a>
+            </div>
+          </div>
+          <a href="pages/gastronomie.html">GASTRONOMIE</a>
+          <a href="pages/album.html">ALBUM</a>
+          <a href="pages/quizz.html">QUIZZ</a>
+          <a href="pages/contact.html">CONTACT</a>
+        </nav>
+        <div class="header-right">
+          <!-- Menu burger pour affichage mobile -->
+          <div class="nav-toggle" onclick="document.querySelector('.nav-bar').classList.toggle('active')">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Widget météo intégré depuis un service externe -->
+      <div class="meteo-container">
+        <iframe
+          src="https://api.wo-cloud.com/content/widget/?geoObjectKey=16805240&language=fr&region=FR&timeFormat=HH:mm&windUnit=kmh&systemOfMeasurement=metric&temperatureUnit=celsius"
+          name="CW2" width="100" height="100"
+          style="border: 1px solid #10658E; border-radius: 14px; overflow: hidden;"></iframe>
+
+      </div>
+
+      <!-- Bloc d’accroche principal avec titre, sous-titre et bouton -->
+      <section class="hero">
+        <div class="hero-content">
+          <p>BIENVENUE A</p>
+          <h2 class="titre-principal">Palma de Majorque</h2>
+          <a href="pages/tourisme.html" class="btn">Découvrir la ville</a>
+        </div>
+      </section>
+
+      <!-- Pied de page avec contact mail et mention de droits -->
+      <footer class="footer">
+        <a href="mailto:martin.pawlowski@utt.fr">PAWLOWSKI Martin</a> — © 2025 Palma de Majorque — Tous droits réservés.
+      </footer>
+
+    </div>
+  </section>
+</body>
+
+</html>
