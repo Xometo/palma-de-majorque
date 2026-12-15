@@ -1,0 +1,1549 @@
+:root {
+  --color-bg: #F0E6D5;
+  --color-principal: #2C9C99;
+  --color-nav-bg: rgba(0, 60, 80, 0.9);
+  --color-nav-hover: #2C9C99;
+  --color-btn: #0e4b58;
+  --color-white: #ffffff;
+  --color-footer: #145C70;
+  --color-footer-text: #F9F9F5;
+}
+
+/* CSS Principal pour Palma de Majorque */
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--color-bg);
+  display: flex;
+  flex-direction: column;
+  scroll-behavior: smooth;
+}
+.titre-principal {
+  font-size: 6rem;
+  text-align: center;
+  font-family: "Expletus Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  color: var(--color-white);
+  margin: 0px;
+}
+
+h2 {
+  font-size: 2rem;
+  color: var(--color-principal);
+  font-weight: bold;
+
+}
+
+body {
+  cursor: url('../img/cursors.png') 0 0, auto;
+}
+
+.nav-bar a,
+h2,
+h3,
+.dropbtn {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Bouton commun */
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  font-size: 1.1rem;
+  background-color: var(--color-btn);
+  color: var(--color-white);
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: var(--color-nav-hover);
+}
+
+.header-home {
+  display: flex;
+  justify-content: space-between;
+  border-radius: 15px;
+  align-items: center;
+  background: var(--color-nav-bg);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 50px;
+}
+
+.header-left {
+  width: 10%;
+}
+
+.header-right {
+  width: 10%;
+}
+
+.logo {
+  margin-left: 40px;
+  height: 35px;
+}
+
+/* Barre de navigation */
+.nav-bar {
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Liens & bouton dropdown */
+.nav-bar a,
+.dropbtn {
+  position: relative;
+  display: flex;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--color-white);
+  text-decoration: none;
+  padding: 5px 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  overflow: hidden;
+  transition: color 0.3s ease;
+  z-index: 1;
+}
+
+/* Surlignement animé */
+.nav-bar a::before,
+.dropbtn::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  bottom: 0;
+  left: 0;
+  background-color: var(--color-nav-hover);
+  border-radius: 15px;
+  z-index: -1;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.nav-bar a:hover::before,
+.dropbtn:hover::before {
+  transform: scaleX(1);
+}
+
+/* Dropdown container */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Contenu du dropdown */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: var(--color-nav-bg);
+  min-width: 180px;
+  border-radius: 0 0 6px 6px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 999;
+}
+
+/* Liens du dropdown */
+.dropdown-content a {
+  display: block;
+  padding: 12px 16px;
+  font-size: 1rem;
+  font-weight: normal;
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+/* Affichage au survol */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.separator {
+  height: 4px;
+  background-color: var(--color-principal);
+  margin: 40px 0;
+}
+
+.footer {
+  background-color: var(--color-footer);
+  color: var(--color-footer-text);
+  border-radius: 15px;
+  text-align: center;
+  padding: 3px;
+  font-size: 1rem;
+}
+
+.footer a {
+  text-decoration: none;
+  color: var(--color-footer-text);
+}
+
+
+/* PAGE D'ACCUEIL */
+
+.home {
+  background-image: url('../img/background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  /* Effet de parallaxe léger : l’image reste fixe lors du scroll */
+  height: 100vh;
+  /* Prend toute la hauteur visible de la fenêtre (viewport) */
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.meteo-container {
+  position: fixed;
+  /* Fixe l'élément à l'écran, même lors du défilement */
+  top: 100px;
+  right: 8%;
+  z-index: 1000;
+  /* Très haute priorité d'affichage : s'affiche au-dessus de presque tout */
+  width: auto;
+  height: auto;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(100vh - 80px);
+  /* Hauteur de l'écran moins l'en-tête (valeur souvent ajustée à la main) */
+  text-align: center;
+}
+
+.hero-content p {
+  font-size: 2rem;
+  margin: 0;
+  color: #f9f4ef;
+}
+
+.hero-content h1 {
+  font-size: 7rem;
+  /* Très grande taille pour un effet visuel impactant */
+  margin: 10px 0;
+  font-weight: bold;
+  color: #f9f4ef;
+}
+
+
+/*PAGE TOURISME */
+.tourisme-container {
+  max-width: 1200px;
+  margin: 50px auto;
+}
+
+.imgbtn-container-trsm {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 300px;
+  background-color: #F0E6D5;
+}
+
+.imgbtn {
+  width: 150px;
+  height: auto;
+  border-radius: 10px;
+  cursor: pointer;
+  border-radius: 20%;
+}
+
+.imgbtn-label {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  margin-top: 10px;
+  font-size: 1.5rem;
+  color: #2C9C99;
+  font-weight: bold;
+}
+
+/* ---- FLASH CARD  ----- */
+.flashcard-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 100px;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 40px;
+  background-color: #2E6E80;
+  border-radius: 10%;
+}
+
+.flashcard {
+  width: 400px;
+  height: 320px;
+  perspective: 1000px;
+  margin: auto 50px;
+}
+
+.flashcard-inner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transition: transform 0.6s ease;
+  transform-style: preserve-3d;
+}
+
+.flashcard:hover .flashcard-inner {
+  transform: rotateY(180deg);
+}
+
+.flashcard-front,
+.flashcard-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.flashcard-front {
+  background-color: #ffffff;
+}
+
+.flashcard-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.flashcard-front h3 {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  color: #145C70;
+  text-align: center;
+}
+
+.flashcard-back {
+  background-color: #2C9C99;
+  color: #fff;
+  padding: 20px;
+  transform: rotateY(180deg);
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.flashcard-back p {
+  font-size: 1.3em;
+}
+
+
+/* PAGE HISTOIRE */
+.histoire-container {
+  max-width: 1280px;
+  margin: 50px auto;
+}
+
+.titre-histoire {
+  color: #2C9C99;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.imgbtn-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 500px;
+  background-color: #F0E6D5;
+}
+
+.scroll-container {
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+  width: max-content;
+}
+
+.panel {
+  position: relative;
+  flex: 0 0 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.content {
+  position: relative;
+  max-width: 500px;
+  z-index: 2;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.content h2 {
+  color: #2C9C99;
+}
+
+.content p {
+  text-align: justify;
+}
+
+.parallax-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.video-wrapper {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 10px;
+  background-color: #F0E6D5;
+  border: 4px solid #2C9C99;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.video-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+/* PAGE CARTE TOURISTIQUE */
+.carte-touristique {
+  background-color: #F0E6D5;
+  text-align: center;
+}
+
+.carte-touristique h2 {
+  color: #2C9C99;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.carte-container {
+  position: relative;
+  /* Permet de positionner les .point en absolu à l’intérieur */
+  max-width: 1000px;
+  margin: auto;
+  /* Centre horizontalement */
+}
+
+.carte-container img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.point {
+  width: 20px;
+  height: 20px;
+  background-color: black;
+  border-radius: 50%;
+  /* Rend chaque point parfaitement circulaire */
+  position: absolute;
+  /* Permet de le placer librement sur la carte */
+  transform: translate(-50%, -50%);
+  /* Centre le point sur ses coordonnées (top/left), ce qui est important
+                                       pour une position précise sur l’image */
+  cursor: pointer;
+}
+
+.info-box {
+  position: absolute;
+  /* Position flottante proche du curseur ou du point */
+  background: #ffffff;
+  border: 2px solid #2C9C99;
+  border-radius: 12px;
+  padding: 15px;
+  width: 250px;
+  display: none;
+  /* Masquée par défaut, affichée dynamiquement en JS */
+  z-index: 10;
+  /* S’assure que la boîte passe devant l’image et les points */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  /* Donne un effet de carte "flottante" */
+}
+
+.info-text h3 {
+  margin: 0;
+  color: #145C70;
+  font-size: 1.1rem;
+}
+
+.info-text p {
+  margin: 5px 0 0;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+
+/* PAGE GASTRONOMIE */
+.btngas {
+  margin-left: 22%;
+  /* Décale manuellement le bouton vers la droite : à ajuster en responsive */
+  font-size: 1.3rem;
+}
+
+.gastronomie-container {
+  max-width: 1200px;
+  margin: 50px auto;
+  /* Centre le conteneur horizontalement avec un espacement vertical */
+}
+
+.gastronomie-container h1 {
+  font-size: 2.5rem;
+  text-align: center;
+  color: #2C9C99;
+}
+
+
+.gastronomie-container p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  /* Améliore la lisibilité en augmentant l’espacement entre lignes */
+  text-align: justify;
+  /* Justifie les paragraphes pour une présentation propre en bloc */
+}
+
+.container66 {
+  width: 70%;
+  /* Ce bloc prend 70% de la largeur de la ligne */
+  padding: 10px;
+  padding-bottom: 50px;
+
+}
+
+.container66 h2 {
+  font-size: 1.8rem;
+  color: #2C9C99;
+}
+
+.container33 {
+  width: 40%;
+  /* Ce bloc prend 40%, donc l'ensemble dépasse 100% (à surveiller selon le contexte ou à corriger avec `flex-wrap`) */
+  padding: 10px;
+}
+
+.container33 img {
+  width: 100%;
+  border-radius: 15%;
+  /* Donne une forme douce, entre un carré et un ovale : moins courant qu’un simple border-radius en px */
+}
+
+.container-resume {
+  display: flex;
+  /* Utilise Flexbox pour placer les deux blocs côte à côte */
+  align-items: end;
+  /* Aligne les éléments en bas du conteneur (plutôt rare, à tester visuellement) */
+}
+
+
+/* PAGE RECETTES */
+.recette-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  /* Espacement vertical entre chaque .recette-item */
+  padding: 40px;
+  background-color: #F0E6D5;
+}
+
+.recette-item {
+  display: flex;
+  background-color: #2C9C99;
+  border-radius: 10px;
+  overflow: hidden;
+  /* Masque les débordements, notamment pour l’image arrondie */
+  cursor: pointer;
+  transition: transform 0.2s;
+  /* Animation fluide lors du hover */
+  max-width: 900px;
+  align-items: center;
+  margin: auto;
+  /* Centre horizontalement chaque carte */
+}
+
+.recette-item:hover {
+  transform: scale(1.02);
+  /* Légère mise en avant de la carte au survol */
+}
+
+.recette-item img {
+  width: 350px;
+  object-fit: cover;
+  /* Remplit l'espace sans déformer l’image */
+}
+
+.recette-text {
+  padding: 20px;
+  color: #F0E6D5;
+}
+
+.recette-item h2 {
+  color: #F0E6D5;
+}
+
+/* ========== MODALE GÉNÉRALE ========== */
+.modal {
+  display: none;
+  /* Masquée par défaut, visible via JavaScript */
+  position: fixed;
+  /* Superposée à l’écran complet */
+  z-index: 999;
+  /* Très haute priorité d’affichage */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  /* Active le scroll vertical uniquement si nécessaire */
+  background-color: rgba(0, 0, 0, 0.6);
+  /* Fond semi-transparent noir pour l’effet d’arrière-plan */
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.modal-content {
+  background-color: #f9f9f5;
+  margin: auto;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 1000px;
+  font-family: 'Montserrat', sans-serif;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  /* Effet d’élévation visuelle */
+  animation: fadeIn 0.3s ease-in-out;
+  /* Animation d’apparition (nécessite @keyframes fadeIn défini ailleurs) */
+}
+
+/* ========== TITRE DE LA MODALE ========== */
+.modal-title h2 {
+  text-align: center;
+  color: #2C9C99;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+/* ========== BOUTON DE FERMETURE ========== */
+.close {
+  color: #145C70;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close:hover {
+  color: #2C9C99;
+}
+
+/* ========== CONTENU INTÉRIEUR DE LA MODALE ========== */
+.recette-container {
+  display: flex;
+  /* Deux colonnes côte à côte : .recette-left et .recette-right */
+}
+
+.recette-left,
+.recette-right {
+  min-width: 280px;
+}
+
+.recette-left h3,
+.recette-right h3 {
+  color: #145C70;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.recette-left ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.recette-left li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #000;
+}
+
+.recette-right p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+  text-align: justify;
+}
+
+.source {
+  font-style: italic;
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.recette-list h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #2C9C99;
+  margin-bottom: 40px;
+}
+
+
+
+/* PAGE RESTAURANTS */
+.restaurant-page {
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 20px;
+  background-color: #F0E6D5;
+  /* Conteneur principal centré avec largeur limitée, padding horizontal pour éviter que le contenu touche les bords */
+}
+
+.restaurant-page h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #2C9C99;
+  margin-bottom: 40px;
+}
+
+.restaurant-grid {
+  display: flex;
+  flex-wrap: wrap;
+  /* Permet aux cartes de passer à la ligne si l’espace manque */
+  gap: 40px;
+  /* Espacement horizontal et vertical entre les cartes */
+  justify-content: center;
+}
+
+.restaurant-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  /* Ombre légère pour effet carte flottante */
+  width: 300px;
+  overflow: hidden;
+  /* Coupe ce qui dépasse (utile si image ou texte déborde) */
+  transition: transform 0.3s ease;
+  /* Animation fluide au survol */
+}
+
+.restaurant-card:hover {
+  transform: translateY(-10px);
+  /* Déplace légèrement la carte vers le haut pour un effet interactif */
+}
+
+.restaurant-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  /* Couvre l’espace prévu sans déformer l’image */
+}
+
+.restaurant-card h2 {
+  font-size: 1.5rem;
+  margin: 15px;
+  color: #145C70;
+}
+
+.restaurant-card p {
+  margin: 0 15px 15px;
+  font-size: 1rem;
+  color: #333;
+}
+
+.btn-resto {
+  display: block;
+  margin: 15px;
+  padding: 10px;
+  text-align: center;
+  background-color: #2C9C99;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.btn-resto:hover {
+  background-color: #145C70;
+}
+
+.stars {
+  margin: 0 15px 10px;
+  font-size: 1.2rem;
+  color: #FFD700;
+  /* Couleur dorée pour les étoiles remplies */
+}
+
+.star {
+  margin-right: 2px;
+}
+
+.star.empty {
+  color: #ccc;
+  /* Gris pour les étoiles vides, plus discret */
+}
+
+
+/* PAGE ALBUM */
+/* Loader plein écran */
+#loader {
+  position: fixed;
+  /* Reste en haut de tous les éléments, même pendant le scroll */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #F0E6D5;
+  display: flex;
+  /* Centre l’icône via Flexbox */
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  /* Très haute priorité pour masquer tout le contenu pendant le chargement */
+  transition: opacity 0.5s ease;
+  /* Utilisé pour une disparition en fondu fluide */
+}
+
+/* Logo animé dans le loader */
+.loader-icon {
+  width: 100px;
+  height: auto;
+  /* Maintient les proportions de l’image */
+  object-fit: contain;
+  /* S’assure que l’image ne déborde pas même si elle est dans un conteneur réduit */
+  animation: pulse 1.2s infinite ease-in-out;
+  /* Applique l’animation définie ci-dessous, en boucle */
+}
+
+/* Animation d’apparition/disparition douce avec effet "rebond" */
+@keyframes pulse {
+
+  0%,
+  100% {
+    transform: scale(1);
+    /* Taille normale */
+    opacity: 0.8;
+    /* Légèrement translucide */
+  }
+
+  50% {
+    transform: scale(1.1);
+    /* Légèrement agrandie */
+    opacity: 1;
+    /* Entièrement visible */
+  }
+}
+
+/* Conteneur principal de la galerie d’images et vidéos */
+.album-section {
+  text-align: center;
+  max-width: 1200px;
+  margin: 50px auto;
+}
+
+/* Titre de la section galerie */
+.album-section h2 {
+  color: #2C9C99;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+/* Mise en page responsive des médias avec grid */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  /* Nombre de colonnes auto-adaptatif : min 250px */
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Styles communs aux images et vidéos */
+.gallery img,
+.gallery video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* Remplit sans distorsion, coupe si nécessaire */
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  /* Effet de carte légère */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  /* Animation fluide sur hover */
+}
+
+/* Zoom léger au survol */
+.gallery img:hover,
+.gallery video:hover {
+  transform: scale(1.03);
+  /* Légère mise en avant */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  /* Ombre plus marquée au survol */
+}
+
+
+
+
+/* PAGE QUIZZ */
+.quiz-container {
+  max-width: 700px;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+  /* Centre horizontalement */
+  border-radius: 12px;
+  text-align: center;
+}
+
+.question-block {
+  display: none;
+  /* Toutes les questions sont masquées par défaut */
+}
+
+.question-block.active {
+  display: block;
+  /* Seule la question active est visible */
+}
+
+.question-text {
+  color: #145C70;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+.answer-btn {
+  display: block;
+  width: 100%;
+  /* Chaque bouton prend toute la largeur du bloc */
+  margin: 10px 0;
+  padding: 12px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #2C9C99;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  /* Animation fluide au survol */
+}
+
+.answer-btn:hover {
+  background-color: #145C70;
+}
+
+.answer-btn.correct {
+  background-color: #28a745 !important;
+  /* Vert vif pour la bonne réponse */
+}
+
+.answer-btn.wrong {
+  background-color: #dc3545 !important;
+  /* Rouge vif pour la mauvaise réponse */
+}
+
+.result-block {
+  margin-top: 30px;
+  font-size: 1.2rem;
+  color: #145C70;
+}
+
+.result-block img {
+  margin-top: 20px;
+  max-width: 80%;
+  /* Empêche que le certificat déborde du conteneur */
+}
+
+.restart-btn {
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-size: 1rem;
+  background-color: #ccc;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.restart-btn:hover {
+  background-color: #999;
+}
+
+.question-block img {
+  max-width: 250px;
+  /* Taille maximale des images de questions */
+  border-radius: 8px;
+  /* Coins arrondis pour un rendu plus doux */
+}
+
+/* Boîte audio d’ambiance musicale dans le quiz */
+.audio-box {
+  background-color: #f0f7f7;
+  border-left: 5px solid #2C9C99;
+  /* Accent vertical pour attirer l’attention */
+  padding: 20px;
+  margin: 30px auto;
+  max-width: 600px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  /* Légère ombre pour effet flottant */
+  text-align: center;
+}
+
+.audio-label {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #2C9C99;
+  margin-bottom: 10px;
+}
+
+.audio-box audio {
+  width: 100%;
+  max-width: 100%;
+  border-radius: 4px;
+}
+
+
+/* PAGE CONTACT */
+.contact-section {
+  padding: 60px 20px;
+  background-color: #F0E6D5;
+  text-align: center;
+}
+
+.contact-section h2 {
+  color: #2C9C99;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.contact-form {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #2E6E80;
+  /* Fond bleu foncé qui contraste avec les champs clairs */
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  /* Effet carte flottante */
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  /* Permet l'affichage vertical en mode mobile */
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.form-group label {
+  margin-bottom: 6px;
+  color: #F0E6D5;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  resize: vertical;
+  /* L’utilisateur peut redimensionner verticalement la zone de texte */
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #2C9C99;
+  /* Couleur personnalisée au focus */
+}
+
+.form-button {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.form-button button {
+  background-color: #2C9C99;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+  /* Animation de transition fluide */
+}
+
+.form-button button:hover {
+  background-color: #145C70;
+}
+
+/* ======= ÉQUIPE ======= */
+
+.team-section {
+  padding: 60px 20px;
+  background-color: #F0E6D5;
+  text-align: center;
+}
+
+.team-section h2 {
+  color: #2C9C99;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.team-container {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+  /* Permet de passer en colonne si l’écran est petit */
+}
+
+.team-member {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: #2E6E80;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  max-width: 350px;
+}
+
+.team-member img {
+  width: 100px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50% / 60%;
+  /* Forme ovale verticale personnalisée */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.role h3 {
+  margin: 0;
+  color: #F0E6D5;
+  font-size: 1.2rem;
+}
+
+.role p {
+  margin: 5px 0 0;
+  color: #fff;
+  font-size: 1rem;
+}
+
+/* MENU BURGER MOBILE (affiché uniquement en petit écran via media query)  */
+.nav-toggle {
+  display: none;
+  /* Masqué par défaut, visible via media query */
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.nav-toggle span {
+  background: #fff;
+  height: 3px;
+  width: 25px;
+  margin: 4px 0;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+
+/* MEDIA QUERY   */
+@media (max-width: 768px) {
+  .header-home,.footer{
+    border-radius: 0%;
+  }
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-bar {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 50px;
+    left: 0;
+    width: 100%;
+    background-color: rgba(0, 60, 80, 0.95);
+    z-index: 999;
+  }
+
+  .nav-bar.active {
+    display: flex;
+  }
+
+  .nav-bar a {
+    padding: 15px;
+    text-align: center;
+    margin: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  /* Afficher le contenu dropdown directement dans le menu burger */
+  .dropdown {
+    display: block;
+    width: 100%;
+    text-align: left;
+    /* Ajout pour aligner à droite */
+  }
+
+  .dropbtn {
+    width: 100%;
+    text-align: left;
+    /* Alignement à droite */
+    justify-content: flex-start;
+    /* Alignement à droite */
+    padding-right: 20px;
+    /* Espacement comme les autres liens */
+    margin: 0;
+    /* Supprime la marge inutile */
+    padding: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .dropdown-content {
+    position: static;
+    display: none;
+    width: 100%;
+    box-shadow: none;
+    background-color: rgba(0, 40, 60, 0.8);
+  }
+
+  .dropdown-content a {
+    padding: 12px;
+    text-align: left;
+    /* Alignement à droite pour les sous-liens */
+    padding-right: 20px;
+    /* Même espacement que le menu principal */
+  }
+
+  /* Masquer le widget météo */
+  .meteo-container {
+    display: none;
+  }
+
+  /* Ajustements pour le contenu hero */
+  .titre-principal {
+    font-size: 4rem;
+  }
+
+  .hero-content p {
+    font-size: 1.5rem;
+  }
+
+  /* === PAGE ALBUM : galerie responsive === */
+  .album-section {
+    padding: 30px 15px;
+  }
+
+  .album-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .gallery img,
+  .gallery video {
+    border-radius: 8px;
+  }
+
+
+
+  .imgbtn-container-trsm {
+    flex-direction: row;
+    justify-content: center;
+    gap: 120px;
+    flex-wrap: wrap;
+  }
+
+  .imgbtn-container {
+    flex-direction: row;
+    justify-content: center;
+    gap: 120px;
+    flex-wrap: wrap;
+  }
+
+
+  .main-container,
+  .tourisme-container {
+    width: 100%;
+    max-width: 1280px;
+    margin: 10px auto;
+  }
+
+  .imgbtn {
+    width: 100px;
+  }
+
+  .panel h2 {
+    font-size: 1.3rem;
+  }
+
+  .panel p {
+    font-size: 0.95rem;
+  }
+
+  .scroll-container {
+    display: block !important;
+    /* force layout vertical */
+    overflow: visible !important;
+    height: auto !important;
+    width: 100% !important;
+  }
+
+  .panel {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .panel .content {
+    max-width: 100%;
+    background: none;
+    padding: 0;
+    margin-bottom: 10px;
+  }
+
+  .panel img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    margin-top: 10px;
+    border-radius: 10px;
+  }
+
+  .parallax-image {
+    position: static !important;
+    transform: none !important;
+  }
+}
+
+/* Ajustements spécifiques pour les téléphones */
+@media (max-width: 425px) {
+  .titre-principal {
+    font-size: 3.8rem;
+  }
+  .footer{
+    font-size: 0.7rem;
+  }
+  .hero-content p {
+    font-size: 1.2rem;
+  }
+
+  .album-gallery img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+
+  .container-resume {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .container33,
+  .container66 {
+    width: 100%;
+  }
+
+  .container33 img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  .container66 h2 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+  }
+
+  .container66 p {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .container-resume:nth-of-type(2) {
+    flex-direction: column-reverse !important;
+  }
+
+  .recette-list {
+    padding: 20px 10px;
+  }
+
+  .recette-item {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .recette-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  .recette-text h2 {
+    font-size: 1.2rem;
+  }
+
+  .recette-text p {
+    font-size: 1rem;
+    padding: 0 10px;
+  }
+
+  /* Modale responsive */
+  .modal-content {
+    position: relative;
+    width: 95%;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 15px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    background: white;
+  }
+
+  .recette-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .recette-left,
+  .recette-right {
+    width: 100%;
+  }
+
+  .recette-left ul {
+    padding-left: 20px;
+  }
+
+  .recette-left h3,
+  .recette-right h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+  }
+
+  .recette-right p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  .modal-title h2 {
+    font-size: 1.2rem;
+    text-align: center;
+  }
+
+  .close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 2rem;
+    color: #333;
+    z-index: 10;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+
+  .imgbtn-container-trsm {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+  }
+
+
+  .flashcard-front img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  /* Texte du dos de la carte */
+  .flashcard-back p {
+    font-size: 0.7rem;
+    padding: 12px;
+    line-height: 1.5;
+  }
+
+  .flashcard {
+    width: 400px;
+    height: 200px;
+  }
+
+}
+
+
+
+.main-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  width: 100%;
+}
