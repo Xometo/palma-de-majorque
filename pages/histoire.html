@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bienvenue sur le site dédié à Palma de Majorque">
+  <meta name="author" content="Pawlowski Martin">
+  <meta name="keywords" content="Palma, Majorque, tourisme, histoire, gastronomie, album, quizz, contact">
+  <title>Histoire - Palma de Majorque</title>
+  <link rel="stylesheet" href="../style/style.css" />
+  <link rel="icon" href="../img/favicon.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="main-container">
+    <header class="header-home">
+        <div class="header-left">
+          <img src="../img/logo.png" alt="Logo Palma" class="logo" />
+        </div>
+        <nav class="nav-bar">
+          <a href="../index.html">ACCUEIL</a>
+          <div class="dropdown">
+            <button class="dropbtn">VILLE</button>
+            <div class="dropdown-content">
+              <a href="histoire.html">Histoire</a>
+              <a href="tourisme.html">Tourisme</a>
+              <a href="carte.html">Carte</a>
+            </div>
+          </div>
+          <a href="gastronomie.html">GASTRONOMIE</a>
+          <a href="album.html">ALBUM</a>
+          <a href="quizz.html">QUIZZ</a>
+          <a href="contact.html">CONTACT</a>
+        </nav>
+        <div class="header-right">
+          <div class="nav-toggle" onclick="document.querySelector('.nav-bar').classList.toggle('active')">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </header>
+
+    <div class="histoire-container">
+      <h2 class="titre-histoire">L'Histoire de Palma interactive</h2>
+      <div class="separator"></div>
+
+      <div class="imgbtn-container">
+        <div>
+          <a href="#timeline"><img src="../img/histoire/timebtn.png" alt="timeline" class="imgbtn"></a>
+          <h2 class="imgbtn-label">TimeLine</h2>
+        </div>
+        <div>
+          <a href="#reportage"><img src="../img/histoire/reportagebtn.png" alt="reportage" class="imgbtn"></a>
+          <h2 class="imgbtn-label">Reportage</h2>
+        </div>
+      </div>
+
+      <div class="separator"></div>
+      <h2>TimeLine</h2>
+
+      <div class="scroll-container" id="timeline">
+        <!-- Chaque panel = une étape historique -->
+        <section class="panel">
+          <div class="content">
+            <h2>123 avant J.-C. — Fondation romaine</h2>
+            <p>Palma, alors appelée Palma de Majoris, est fondée par les Romains sous le commandement de Quintus Caecilius Metellus Balearicus.</p>
+          </div>
+          <img src="../img/histoire/img1.jpg" class="parallax-image" alt="Image romaine">
+        </section>
+
+        <section class="panel">
+          <div class="content">
+            <h2>902 — Conquête musulmane</h2>
+            <p>Les armées musulmanes prennent le contrôle de l'île et transforment Palma en Medina Mayurqa.</p>
+          </div>
+          <img src="../img/histoire/img2.jpeg" class="parallax-image" alt="Image musulmane">
+        </section>
+
+        <section class="panel">
+          <div class="content">
+            <h2>1229 — Reconquête par Jacques Ier</h2>
+            <p>Jacques Ier d’Aragon reprend la ville et initie une transformation chrétienne.</p>
+          </div>
+          <img src="../img/histoire/img3.jpeg" class="parallax-image" alt="Image chrétienne">
+        </section>
+
+        <section class="panel">
+          <div class="content">
+            <h2>1601 — La Lonja de Palma</h2>
+            <p>Construction de la Lonja, chef-d’œuvre gothique et centre du commerce maritime.</p>
+          </div>
+          <img src="../img/histoire/img4.jpg" class="parallax-image" alt="Image Lonja">
+        </section>
+
+        <section class="panel">
+          <div class="content">
+            <h2>1936-1939 — Guerre civile espagnole</h2>
+            <p>Palma est tenue par les nationalistes et subit des bombardements des forces républicaines.</p>
+          </div>
+          <img src="../img/histoire/img5.jpg" class="parallax-image" alt="Image guerre civile">
+        </section>
+      </div>
+
+      <div class="separator"></div>
+      <h2 id="reportage">Reportage</h2>
+
+      <div class="video-wrapper">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/lUwJTZ5FGP0?si=jN7icCnWfamAMvFJ"
+          title="Reportage Palma" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <footer class="footer">
+      © 2025 Palma de Majorque — Tous droits réservés.
+    </footer>
+  </div>
+
+
+<!-- Script généré avec l’aide de ChatGPT, puis modifié pour ce projet -->
+  <script src="../script/histoire.js"></script>
+</body>
+
+</html>

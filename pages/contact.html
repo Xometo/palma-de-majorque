@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bienvenue sur le site dédié à Palma de Majorque">
+  <meta name="author" content="Pawlowski Martin">
+  <meta name="keywords" content="Palma, Majorque, tourisme, histoire, gastronomie, album, quizz, contact">
+  <title>Contact - Palma de Majorque</title>
+  <link rel="stylesheet" href="../style/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="../img/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+  <div class="main-container">
+
+    <!-- En-tête du site avec navigation principale -->
+    <header class="header-home">
+      <div class="header-left">
+        <img src="../img/logo.png" alt="Logo Palma" class="logo" />
+      </div>
+
+      <!-- Menu avec sous-menu déroulant pour la section "VILLE" -->
+      <nav class="nav-bar">
+        <a href="../index.html">ACCUEIL</a>
+        <div class="dropdown">
+          <button class="dropbtn">VILLE</button>
+          <div class="dropdown-content">
+            <a href="histoire.html">Histoire</a>
+            <a href="tourisme.html">Tourisme</a>
+            <a href="carte.html">Carte</a>
+          </div>
+        </div>
+        <a href="gastronomie.html">GASTRONOMIE</a>
+        <a href="album.html">ALBUM</a>
+        <a href="quizz.html">QUIZZ</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+
+      <!-- Bouton hamburger pour navigation mobile -->
+      <div class="header-right">
+        <div class="nav-toggle" onclick="document.querySelector('.nav-bar').classList.toggle('active')">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Formulaire de contact -->
+    <section class="contact-section">
+      <h2>Contactez-nous</h2>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <!-- Champs nom et prénom regroupés -->
+          <div class="form-group">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" required>
+          </div>
+
+          <div class="form-group">
+            <label for="prenom">Prénom</label>
+            <input type="text" id="prenom" name="prenom" required>
+          </div>
+        </div>
+
+        <!-- Champ e-mail -->
+        <div class="form-group">
+          <label for="email">Adresse e-mail</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <!-- Champ téléphone -->
+        <div class="form-group">
+          <label for="telephone">Numéro de téléphone</label>
+          <input type="tel" id="telephone" name="telephone" required>
+        </div>
+
+        <!-- Champ message -->
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <!-- Bouton d’envoi -->
+        <div class="form-button">
+          <button type="submit">Envoyer</button>
+        </div>
+      </form>
+    </section>
+
+    <div class="separator"></div>
+
+    <!-- Présentation des membres de l’équipe -->
+    <section class="team-section">
+      <h2>Notre Équipe</h2>
+
+      <div class="team-container">
+
+        <!-- Chaque membre est présenté avec une image, un nom et un rôle -->
+        <div class="team-member">
+          <img src="../img/contact/martin.jpg" alt="Membre 1">
+          <div class="role">
+            <h3>PAWLOWSKI Martin</h3>
+            <p>Chef de projet</p>
+          </div>
+        </div>
+
+        <div class="team-member">
+          <img src="../img/contact/membre2.svg" alt="Membre 2">
+          <div class="role">
+            <h3>M. M.</h3>
+            <p>Cliente</p>
+          </div>
+        </div>
+
+        <div class="team-member">
+          <img src="../img/contact/membre3.svg" alt="Membre 3">
+          <div class="role">
+            <h3>I. T. K.</h3>
+            <p>Relecteur</p>
+          </div>
+        </div>
+
+        <div class="team-member">
+          <img src="../img/contact/membre4.svg" alt="Membre 4">
+          <div class="role">
+            <h3>R. Z.</h3>
+            <p>Relecteur</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer class="footer">
+      <a href="mailto:martin.pawlowski@utt.fr">PAWLOWSKI Martin</a> — © 2025 Palma de Majorque — Tous droits réservés.
+    </footer>
+
+  </div>
+</body>
+
+</html>

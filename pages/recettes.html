@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bienvenue sur le site dédié à Palma de Majorque">
+  <meta name="author" content="Pawlowski Martin">
+  <meta name="keywords" content="Palma, Majorque, tourisme, histoire, gastronomie, album, quizz, contact">
+  <title>Recettes - Palma de Majorque</title>
+  <link rel="stylesheet" href="../style/style.css" />
+  <link rel="icon" href="../img/favicon.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <section class="page">
+    <div class="main-container">
+      <header class="header-home">
+        <div class="header-left">
+          <img src="../img/logo.png" alt="Logo Palma" class="logo" />
+        </div>
+        <nav class="nav-bar">
+          <a href="../index.html">ACCUEIL</a>
+          <div class="dropdown">
+            <button class="dropbtn">VILLE</button>
+            <div class="dropdown-content">
+              <a href="histoire.html">Histoire</a>
+              <a href="tourisme.html">Tourisme</a>
+              <a href="carte.html">Carte</a>
+            </div>
+          </div>
+          <a href="gastronomie.html">GASTRONOMIE</a>
+          <a href="album.html">ALBUM</a>
+          <a href="quizz.html">QUIZZ</a>
+          <a href="contact.html">CONTACT</a>
+        </nav>
+        <div class="header-right">
+          <div class="nav-toggle" onclick="document.querySelector('.nav-bar').classList.toggle('active')">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </header>
+
+      <section class="recette-list">
+        <h2 class="titre-histoire">Recettes de Palma</h2>
+
+        <!-- RECETTE 1 -->
+        <div class="recette-item" onclick="openModal('modal1')">
+          <img src="../img/recettes/recette1.jpg" alt="Riz à l'agneau" />
+          <div class="recette-text">
+            <h2>Riz à l'agneau et tomates ramallet farcies</h2>
+            <p>Un plat aromatique avec des ingrédients typiquement méditerranéens</p>
+          </div>
+        </div>
+
+        <!-- RECETTE 2 -->
+        <div class="recette-item" onclick="openModal('modal2')">
+          <img src="../img/recettes/recette2.jpg" alt="Arroz de moll" />
+          <div class="recette-text">
+            <h2> ARROZ DE MOLL avec tomate Ramallet </h2>
+            <p>Un plat aromatique avec des ingrédients typiquement méditerranéens</p>
+          </div>
+        </div>
+
+        <!-- RECETTE 3 -->
+        <div class="recette-item" onclick="openModal('modal3')">
+          <img src="../img/recettes/recette3.jpg" alt="Trampó" />
+          <div class="recette-text">
+            <h2>Trampó et Pa amb oli</h2>
+            <p>Le repas classique d’été dans la cuisine majorquine ; la salade “trampó” et le célèbre...</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- MODALES qui apparaissent  -->
+      <!-- Fenêtre modale -->
+      <div id="modal1" class="modal">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('modal1')">&times;</span>
+
+          <div class="modal-title">
+            <h2>Recette Majorquine : Riz à l'agneau & légumes</h2>
+          </div>
+          <!--Modale avec le contenu de la reccette 1-->
+          <div class="recette-container">
+            <div class="recette-left">
+              <h3>Ingrédients (2 prs)</h3>
+              <ul>
+                <li>8 tomates de ramallet</li>
+                <li>500 g gigot d'agneau ou rôti</li>
+                <li>150 g rognons</li>
+                <li>200 g courge</li>
+                <li>150 g pois chiches cuits</li>
+                <li>6 artichauts</li>
+                <li>1 c.à.c de cumin</li>
+                <li>1 c.à.c de fleur de sel</li>
+                <li>1 gousse d'ail</li>
+                <li>1 feuille de sauge</li>
+                <li>200 ml Palo</li>
+                <li>1 c.à.c de thym</li>
+                <li>2 fils de safran</li>
+                <li>1 c.à.c paprika Tap de Cortí</li>
+                <li>600 cl bouillon de viande</li>
+                <li>440 g riz rond</li>
+              </ul>
+            </div>
+
+            <div class="recette-right">
+              <h3>Préparation</h3>
+              <p>
+                Placez les gigots d'agneau dans un bol avec quatre tomates coupées, du thym frais, un demi-verre de Palo
+                et
+                du sel. Remplissez d'eau jusqu'à la moitié de la viande.<br><br>
+                Couvrez la viande et mettez-la au four pendant 45 minutes. Ensuite, retirez les tomates et jetez-les,
+                mais
+                laissez l'agneau dans son jus pendant encore 20 minutes.<br><br>
+                Rôtir brièvement les rognons avec de l'ail et de la sauge fraîche. Ouvrir les tomates restantes au
+                sommet
+                de
+                la tige, les vider avec une cuillère et les remplir avec les rognons. Faire rôtir au four à 180°C
+                pendant
+                10
+                minutes.<br><br>
+                Dans une greixonera (pot en argile typique de Majorque), mélangez l'agneau désossé avec les artichauts,
+                la
+                courge en dés et les pois chiches. Ajoutez les tomates concassées mises de côté.<br><br>
+                Assaisonnez avec le cumin, le safran et le paprika Tap de Cortí.<br><br>
+                Lavez le riz, ajoutez-le au bouillon chaud et mettez-le au four à 200°C pendant 17 minutes.<br><br>
+                Servez les tomates farcies avec les rognons et saupoudrez de thym frais.
+              </p>
+              <p class="source">Source : *Tomàtiga de Ramellet – Pagesos i cuiners*</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="modal2" class="modal">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('modal2')">&times;</span>
+
+          <div class="modal-title">
+            <h2>Recette Majorquine : ARROZ DE MOLL avec tomate Ramallet</h2>
+          </div>
+          <!--Modale avec le contenu de la reccette 2-->
+          <div class="recette-container">
+            <div class="recette-left">
+              <h3>Ingrédients (2 prs)</h3>
+              <ul>
+                <li>4 pièce Tomates Ramallet râpées</li>
+                <li>600 g Rouget de roche</li>
+                <li>150 g Oignon blanc haché</li>
+                <li>3 pièce Gousses d'ail épluchées et hachées</li>
+                <li>1 pincée Paprika Tap de Corti</li>
+                <li>3 Fils de safran6 artichauts</li>
+                <li>400 g Riz pour paella</li>
+                <li>Poireau, oignon, céleri</li>
+                <li>Persil frais</li>
+                <li>1 Jaune d'œuf</li>
+                <li>1 c.à.s. Amandes</li>
+                <li>1 c.à.s. Huile d'olive vierge extra</li>
+                <li>1 pincée Fleur de sel</li>
+              </ul>
+            </div>
+
+            <div class="recette-right">
+              <h3>Préparation</h3>
+              <p>
+                Nettoyez les rougets, en séparant la tête, les os, le foie et les filets dépouillés.
+                Préparez un bouillon en faisant sauter le poireau, l'oignon, le céleri et 2 tomates finement
+                coupées.<br><br>
+                Ajoutez les têtes et les arêtes du poisson précédemment frit. Couvrir d'eau et faire bouillir.
+                Ajoutez le persil, filtrez le bouillon et mettez-le de côté.<br><br>
+                Pour la sauce :
+                Faites brièvement frire les amandes et le foie. Ajoutez le "Tap de Corti" et le sel. Laissez refroidir
+                et
+                passez au mixeur pour obtenir une crème fine.<br><br>
+                Battez les jaunes d'œufs en ajoutant progressivement l'huile pour émulsionner. Mélangez le tout et
+                mettez
+                de
+                côté.<br><br>
+                Dans une poêle à paella, faites frire le safran, l'ail, l'oignon et enfin la tomate. Après 5 minutes,
+                ajoutez le riz. Saupoudrez ensuite le poivron rouge sur le dessus et faites frire pendant encore 5
+                minutes.<br><br>
+                Versez le bouillon et assaisonnez de sel. Faites cuire encore 3 minutes, puis mettez-le au four, déposez
+                quelques fines tranches de tomates et les rougets par-dessus.<br><br>
+                Laisser reposer et servir avec la sauce aux amandes et au foie..
+              </p>
+              <p class="source">Source : *Tomátiga de Ramellet. Pagesos i cuiners*</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="modal3" class="modal">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('modal3')">&times;</span>
+
+          <div class="modal-title">
+            <h2>Recette Majorquine : Trampó et Pa amb oli</h2>
+          </div>
+          <!--Modale avec le contenu de la reccette 3-->
+          <div class="recette-container">
+            <div class="recette-left">
+              <h3>Ingrédients (2 prs)</h3>
+              <ul>
+                <li>4 pièce Tomates</li>
+                <li>4 pièce Poivrons verts doux de Majorque</li>
+                <li>1 pièce Oignon blanc</li>
+                <li>Huile d'olive vierge extra</li>
+                <li>Vinaigre balsamique à l'orange</li>
+                <li>1 boîte Thon</li>
+                <li>Sel marin pur</li>
+              </ul>
+            </div>
+
+            <div class="recette-right">
+              <h3>Préparation</h3>
+              <p>
+                Coupez les tomates en deux, retirez le pédoncule et coupez-les en petits cubes. Coupez les poivrons en
+                deux,
+                retirez les graines et le pédoncule et coupez-les également en petits dés. Épluchez les oignons,
+                coupez-les
+                également en petits cubes. Mélangez bien le tout dans un bol. Avant de servir, ajoutez un bon filet
+                d'huile
+                d'olive et de sel, assaisonnez avec un peu de vinaigre selon votre goût et placez dans un bol de service
+                ou
+                répartissez dans 2 assiettes.<br><br>
+                Garnissez ensuite le « trampó » de fenouil marin et de thon selon votre goût.<br><br>
+                Pour le « pa amb oli », faites griller légèrement les tranches de pain. Frottez une gousse d'ail sur le
+                pain
+                si vous le désirez. Coupez les tomates en deux et frottez une demi-tomate sur chaque tranche de pain.
+                Lorsque la tomate est bien mûre, il ne doit rester que la peau. Arrosez ensuite chaque tranche de 1 à 2
+                cuillères d'huile d'olive et salez légèrement. Garnissez ensuite le « pa amb oli » avec du fromage et du
+                jambon. Décorez ou servez avec des oignons de printemps nettoyés, des moitiés de poivrons, des olives et
+                du
+                fenouil marin.<br><br>
+                Laisser reposer et servir
+              </p>
+              <p class="source">Bon profit , bon appétit !</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+<!-- Code généré avec l’aide de ChatGPT, puis modifié pour ce projet -->
+      <script>
+        function openModal(modalId) {
+          document.getElementById(modalId).style.display = "block";
+        }
+
+        function closeModal(modalId) {
+          document.getElementById(modalId).style.display = "none";
+        }
+
+        // Fermer si clic en dehors de la modale
+        window.onclick = function (event) {
+          const modals = document.querySelectorAll(".modal");
+          modals.forEach(function (modal) {
+            if (event.target === modal) {
+              modal.style.display = "none";
+            }
+          });
+        }
+      </script>
+      <footer class="footer">
+        © 2025 Palma de Majorque — Tous droits réservés.
+      </footer>
+    </div>
+  </section>
+</body>
+
+</html>

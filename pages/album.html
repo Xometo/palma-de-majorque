@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bienvenue sur le site dédié à Palma de Majorque">
+  <meta name="author" content="Pawlowski Martin">
+  <meta name="keywords" content="Palma, Majorque, tourisme, histoire, gastronomie, album, quizz, contact">
+  <title>Album - Palma de Majorque</title>
+  <link rel="stylesheet" href="../style/style.css" />
+  <link rel="icon" href="../img/favicon.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="main-container">
+
+    <!-- Animation de chargement avec logo -->
+    <div id="loader">
+      <img src="../img/logo.png" alt="Chargement..." class="loader-icon">
+    </div>
+
+    <!-- En-tête du site avec logo et menu de navigation -->
+    <header class="header-home">
+      <div class="header-left">
+        <img src="../img/logo.png" alt="Logo Palma" class="logo" />
+      </div>
+      <nav class="nav-bar">
+        <a href="../index.html">ACCUEIL</a>
+        <div class="dropdown">
+          <button class="dropbtn">VILLE</button>
+          <div class="dropdown-content">
+            <a href="histoire.html">Histoire</a>
+            <a href="tourisme.html">Tourisme</a>
+            <a href="carte.html">Carte</a>
+          </div>
+        </div>
+        <a href="gastronomie.html">GASTRONOMIE</a>
+        <a href="album.html">ALBUM</a>
+        <a href="quizz.html">QUIZZ</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+      <div class="header-right">
+        <!-- Menu burger pour mobile -->
+        <div class="nav-toggle" onclick="document.querySelector('.nav-bar').classList.toggle('active')">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Section de l’album photo -->
+    <section class="album-section">
+      <h2>Galerie de M. M.</h2>
+      <div class="separator"></div>
+      <div class="gallery">
+        <!-- Alternance d'images et de vidéos illustrant Palma -->
+        <img src="../img/album/1.JPEG" alt="Plage de Palma">
+        <video autoplay muted loop playsinline>
+          <source src="../img/album/video/1.MP4" type="video/mp4">
+          Votre navigateur ne supporte pas la vidéo.
+        </video>
+        <img src="../img/album/2.JPEG" alt="Plage de Palma">
+        <video autoplay muted loop playsinline>
+          <source src="../img/album/video/2.MP4" type="video/mp4">
+          Votre navigateur ne supporte pas la vidéo.
+        </video>
+        <img src="../img/album/3.JPEG" alt="Plage de Palma">
+        <video autoplay muted loop playsinline>
+          <source src="../img/album/video/3.MP4" type="video/mp4">
+          Votre navigateur ne supporte pas la vidéo.
+        </video>
+        <img src="../img/album/4.JPEG" alt="Plage de Palma">
+        <video autoplay muted loop playsinline>
+          <source src="../img/album/video/4.MP4" type="video/mp4">
+          Votre navigateur ne supporte pas la vidéo.
+        </video>
+        <img src="../img/album/5.JPEG" alt="Plage de Palma">
+        <video autoplay muted loop playsinline>
+          <source src="../img/album/video/6.MP4" type="video/mp4">
+          Votre navigateur ne supporte pas la vidéo.
+        </video>
+        <img src="../img/album/6.JPEG" alt="Plage de Palma">
+        <video autoplay muted loop playsinline>
+          <source src="../img/album/video/7.MP4" type="video/mp4">
+          Votre navigateur ne supporte pas la vidéo.
+        </video>
+        <img src="../img/album/7.JPEG" alt="Plage de Palma">
+        <video autoplay muted loop playsinline>
+          <source src="../img/album/video/8.MP4" type="video/mp4">
+          Votre navigateur ne supporte pas la vidéo.
+        </video>
+        <img src="../img/album/8.JPEG" alt="Plage de Palma">
+        <img src="../img/album/9.JPEG" alt="Plage de Palma">
+      </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer class="footer">
+      <a href="mailto:martin.pawlowski@utt.fr">PAWLOWSKI Martin</a> — © 2025 Palma de Majorque — Tous droits réservés.
+    </footer>
+
+    <!-- Script JavaScript pour faire disparaître le loader après chargement -->
+    <script>
+      window.addEventListener("load", () => {
+        const loader = document.getElementById("loader");
+        setTimeout(() => {
+          loader.style.opacity = "0";
+          setTimeout(() => {
+            loader.style.display = "none";
+          }, 500); // durée de la transition de fade-out
+        }, 1500); // délai AVANT disparition (ajustable)
+      });
+    </script>
+  </div>
+</body>
+
+</html>

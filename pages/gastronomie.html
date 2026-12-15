@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bienvenue sur le site dédié à Palma de Majorque">
+  <meta name="author" content="Pawlowski Martin">
+  <meta name="keywords" content="Palma, Majorque, tourisme, histoire, gastronomie, album, quizz, contact">
+  <title>Gastronomie - Palma de Majorque</title>
+  <link rel="stylesheet" href="../style/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="../img/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+  <div class="main-container">
+
+    <!-- En-tête du site avec logo et navigation principale -->
+    <header class="header-home">
+      <div class="header-left">
+        <img src="../img/logo.png" alt="Logo Palma" class="logo" />
+      </div>
+
+      <!-- Menu principal avec un sous-menu dans "Ville" -->
+      <nav class="nav-bar">
+        <a href="../index.html">ACCUEIL</a>
+        <div class="dropdown">
+          <button class="dropbtn">VILLE</button>
+          <div class="dropdown-content">
+            <a href="histoire.html">Histoire</a>
+            <a href="tourisme.html">Tourisme</a>
+            <a href="carte.html">Carte</a>
+          </div>
+        </div>
+        <a href="gastronomie.html">GASTRONOMIE</a>
+        <a href="album.html">ALBUM</a>
+        <a href="quizz.html">QUIZZ</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+
+      <!-- Bouton hamburger pour afficher/cacher le menu sur mobile -->
+      <div class="header-right">
+        <div class="nav-toggle" onclick="document.querySelector('.nav-bar').classList.toggle('active')">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Contenu principal sur la gastronomie locale -->
+    <main class="gastronomie-container">
+
+      <!-- Boutons d'accès rapides vers les pages "Restaurants" et "Recettes" -->
+      <a href="restaurants.html" class="btn btngas">RESTAURANTS</a>
+      <a href="recettes.html" class="btn btngas">RECETTES</a>
+
+      <div class="separator"></div>
+      <h2 class="titre-histoire">La gastronomie majorquine</h2>
+
+      <!-- Trois sections : petit-déjeuner, déjeuner, dîner -->
+      <div class="container">
+
+        <!-- Section petit-déjeuner -->
+        <div class="container-resume">
+          <div class="container66">
+            <h2>Le petit-déjeuner</h2>
+            <p>
+              Pour commencer la journée, les Majorquins apprécient une pâtisserie en forme de spirale appelée
+              ensaïmada. Cette spécialité traditionnelle remonte au XVIIe siècle et se déguste généralement au
+              petit-déjeuner avec un café ou un chocolat chaud.
+            </p>
+          </div>
+          <div class="container33">
+            <p>
+              <a href="#"><img src="../img/gastronomie/ptdej.webp" alt="Petit déjeuner à Majorque"
+                  title="Vers la page Texte"></a>
+            </p>
+          </div>
+        </div>
+
+        <!-- Section déjeuner -->
+        <div class="container-resume">
+          <div class="container33">
+            <p>
+              <a href="#"><img src="../img/gastronomie/dej.webp" alt="Déjeuner à Majorque"
+                  title="Vers la page multimédia"></a>
+            </p>
+          </div>
+          <div class="container66">
+            <h2>Le déjeuner</h2>
+            <p>
+              À l’approche de midi, on retrouve des spécialités comme le fromage Grimalt, la coca de trampo, la panada
+              (tourte à la viande), les soupes de légumes et les tapas variées. Les plats sont souvent accompagnés de
+              pain frotté à la tomate et d’un filet d’huile d’olive.
+            </p>
+          </div>
+        </div>
+
+        <!-- Section dîner -->
+        <div class="container-resume">
+          <div class="container66">
+            <h2>Le dîner</h2>
+            <p>
+              Le soir, la cuisine majorquine fait honneur aux produits de la mer : moules, huîtres, calamars. Côté
+              viande, le cochon de lait noir (lechona) est une spécialité, tout comme la sobrassada. Les plats de riz,
+              souvent enrichis de fruits de mer ou de viande, sont aussi très populaires.
+            </p>
+          </div>
+          <div class="container33">
+            <p>
+              <a href="#"><img src="../img/gastronomie/diner.webp" alt="Dîner à Majorque"
+                  title="Vers la page tableau"></a>
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Pied de page avec mention de droits -->
+    <footer class="footer">
+      <a href="mailto:martin.pawlowski@utt.fr">PAWLOWSKI Martin</a> — © 2025 Palma de Majorque — Tous droits réservés.
+    </footer>
+  </div>
+</body>
+
+</html>

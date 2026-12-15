@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bienvenue sur le site dédié à Palma de Majorque">
+  <meta name="author" content="Pawlowski Martin">
+  <meta name="keywords" content="Palma, Majorque, tourisme, histoire, gastronomie, album, quizz, contact">
+  <title>Restaurants - Palma de Majorque</title>
+  <link rel="stylesheet" href="../style/style.css" />
+  <link rel="icon" href="../img/favicon.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="main-container">
+    <header class="header-home">
+      <div class="header-left">
+        <img src="../img/logo.png" alt="Logo Palma" class="logo" />
+      </div>
+      <nav class="nav-bar">
+        <a href="../index.html">ACCUEIL</a>
+        <div class="dropdown">
+          <button class="dropbtn">VILLE</button>
+          <div class="dropdown-content">
+            <a href="histoire.html">Histoire</a>
+            <a href="tourisme.html">Tourisme</a>
+            <a href="carte.html">Carte</a>
+          </div>
+        </div>
+        <a href="gastronomie.html">GASTRONOMIE</a>
+        <a href="album.html">ALBUM</a>
+        <a href="quizz.html">QUIZZ</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+      <div class="header-right">
+        <div class="nav-toggle" onclick="document.querySelector('.nav-bar').classList.toggle('active')">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </header>
+    <main class="restaurant-page">
+      <h2 class="titre-histoire">Restaurants de Palma</h2>
+
+      <div class="restaurant-grid">
+<!--Liste des restaurant le principe du premier et le même pour les autres-->
+        <div class="restaurant-card">
+          <!--Image du restaurant-->
+          <img src="../img/resto/resto1.jpg" alt="Restaurant 1" />
+          <!--Note du restaurant avec un système d'étoile -->
+          <div class="stars">
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star empty">☆</span>
+          </div>
+          <!--Nom du restaurant-->
+          <h2>La Malvasia</h2>
+          <!--Description du restaurant-->
+          <p>Cuisine méditerranéenne raffinée dans un cadre intime et chaleureux.</p>
+          <!--Liens vers le site du restaurant et Google Maps-->
+          <a href="https://lamalvasiamallorca.com/en/" target="_blank" class="btn-resto">Voir plus</a>
+          <a href="https://www.google.fr/maps/place/LA+MALVASIA+MALLORCA/@39.571092,2.6490445,17z/data=!3m1!4b1!4m6!3m5!1s0x1297931157040e15:0x92c85624a3ad4c27!8m2!3d39.571092!4d2.6490445!16s%2Fg%2F11rrpwqg8r?entry=ttu&g_ep=EgoyMDI1MDYwMS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank" class="btn-resto">Y aller !</a>
+        </div>
+        <div class="restaurant-card">
+          <img src="../img/resto/resto2.jpg" alt="Restaurant 2" />
+          <div class="stars">
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star empty">☆</span>
+            <span class="star empty">☆</span>
+          </div>
+          <h2>Ola del Mar</h2>
+          <p>Cuisine Poissons et fruits de mer frais face au port, avec une vue magnifique.</p>
+          <a href="https://www.oladelmar.es/" target="_blank" class="btn-resto">Voir plus</a>
+          <a href="https://www.google.fr/maps/place/Restaurant+Ola+del+Mar/@39.5605171,2.668406,17z/data=!3m1!4b1!4m6!3m5!1s0x129793b860173479:0x1a3bdadef1f83aae!8m2!3d39.560513!4d2.6709809!16s%2Fg%2F12hrqfmrz?entry=ttu&g_ep=EgoyMDI1MDYwMS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank" class="btn-resto">Y aller !</a>
+        </div>
+        <div class="restaurant-card">
+          <img src="../img/resto/resto3.jpg" alt="Restaurant 1" />
+          <div class="stars">
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+          </div>
+          <h2>Brunchit Mallorca</h2>
+          <p>Adresse branchée pour les amateurs de brunchs gourmands et colorés.</p>
+          <a href="https://brunchit.es/en/restaurantes/brunchit-palma/" target="_blank" class="btn-resto">Voir plus</a>
+          <a href="https://www.google.fr/maps/place/Brunchit/@39.5711734,2.6498652,17z/data=!3m1!4b1!4m6!3m5!1s0x129793d8494decd9:0x4b23d55976d63852!8m2!3d39.5711693!4d2.6524401!16s%2Fg%2F11mxf3k_k6?entry=ttu&g_ep=EgoyMDI1MDYwMS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank" class="btn-resto">Y aller !</a>
+        </div>
+        <div class="restaurant-card">
+          <img src="../img/resto/resto4.jpg" alt="Restaurant 1" />
+          <div class="stars">
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star empty">☆</span>
+          </div>
+          <h2>Tapas Palma</h2>
+          <p>Bar à tapas traditionnel proposant une grande variété de saveurs locales.</p>
+          <a href="https://www.tapaspalma.com/menu" target="_blank" class="btn-resto">Voir plus</a>
+          <a href="https://www.google.fr/maps/place/Tapas+Palma/@39.5697701,2.6292936,17z/data=!4m10!1m2!2m1!1sTapas+Palma!3m6!1s0x1297930b8e7bff57:0x77265b6bb3a16f6b!8m2!3d39.5697701!4d2.6340572!15sCgtUYXBhcyBQYWxtYVoNIgt0YXBhcyBwYWxtYZIBCXRhcGFzX2JhcqoBTQoNL2cvMTFncjJ4Z3pmNRABKgkiBXRhcGFzKAQyHhABIhrw5x5mMYki7OoK3472nNnJ1XR-tlg2MYvYYTIPEAIiC3RhcGFzIHBhbG1h4AEA!16s%2Fg%2F11gr2xgzf5?entry=ttu&g_ep=EgoyMDI1MDYwMS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank" class="btn-resto">Y aller !</a>
+        </div>
+        <div class="restaurant-card">
+          <img src="../img/resto/resto5.jpg" alt="Restaurant 1" />
+          <div class="stars">
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star empty">☆</span>
+            <span class="star empty">☆</span>
+          </div>
+          <h2>El Camino Palma</h2>
+          <p>Expérience culinaire autour des produits locaux et d’une cuisine ouverte.</p>
+          <a href="https://www.elcaminopalma.es/" target="_blank" class="btn-resto">Voir plus</a>
+          <a href="https://www.google.fr/maps/place/El+Camino/@39.5710283,2.6452703,17z/data=!3m1!4b1!4m6!3m5!1s0x129793c990e5732b:0x6d62b30549f89d8b!8m2!3d39.5710242!4d2.6478452!16s%2Fg%2F11f9xss0z5?entry=ttu&g_ep=EgoyMDI1MDYwMS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank" class="btn-resto">Y aller !</a>
+        </div>
+        <div class="restaurant-card">
+          <img src="../img/resto/resto6.jpg" alt="Restaurant 1" />
+          <div class="stars">
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+          </div>
+          <h2>Ritzi Palma</h2>
+          <p>Gastronomie italienne chic avec une touche moderne en plein centre-ville.</p>
+          <a href="https://www.ritzipalma.com/fr/" target="_blank" class="btn-resto">Voir plus</a>
+          <a href="https://www.google.fr/maps/place/Ritzi+Palma/@39.5687175,2.6423286,17z/data=!3m1!4b1!4m6!3m5!1s0x129792449492a923:0xec7e6c091dde9a98!8m2!3d39.5687134!4d2.6449035!16s%2Fg%2F11cs63f_2n?entry=ttu&g_ep=EgoyMDI1MDYwMS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank" class="btn-resto">Y aller !</a>
+        </div>
+        <div class="restaurant-card">
+          <img src="../img/resto/resto7.jpg" alt="Restaurant 1" />
+          <div class="stars">
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star empty">☆</span>
+          </div>
+          <h2>Qvantum Restaurant</h2>
+          <p>Cuisine contemporaine et créative, parfaite pour les amateurs d’innovation.</p>
+          <a href="https://qvantumrestaurant.com/" target="_blank" class="btn-resto">Voir plus</a>
+          <a href="https://www.google.fr/maps/place/Qvantum+Restaurant/@39.5617762,2.6627979,17z/data=!3m1!4b1!4m6!3m5!1s0x1297939df0fae6b3:0xe73b295cc3222b26!8m2!3d39.5617721!4d2.6653728!16s%2Fg%2F11ss6f9_1j?entry=ttu&g_ep=EgoyMDI1MDYwMS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank" class="btn-resto">Y aller !</a>
+        </div>
+        <div class="restaurant-card">
+          <img src="../img/resto/resto8.jpg" alt="Restaurant 1" />
+          <div class="stars">
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star empty">☆</span>
+            <span class="star empty">☆</span>
+          </div>
+          <h2>Es Baret</h2>
+          <p>Petit bistrot local apprécié pour son atmosphère détendue et sa cuisine simple mais savoureuse.</p>
+          <a href="https://lacarte.menu/restaurants/palma-de-mallorca/es-baret" target="_blank" class="btn-resto">Voir
+            plus</a>
+          <a href="https://www.google.fr/maps/place/Es+Baret/@39.5704442,2.6543231,17z/data=!3m1!4b1!4m6!3m5!1s0x129792529b070af3:0xb5093380ef2b8b57!8m2!3d39.5704401!4d2.656898!16s%2Fg%2F1pp2x7w8h?entry=ttu&g_ep=EgoyMDI1MDYwMS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank" class="btn-resto">Y aller !</a>
+        </div>
+        <div class="restaurant-card">
+          <img src="../img/resto/resto9.jpg" alt="Restaurant 1" />
+          <div class="stars">
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+          </div>
+          <h2>Forn de Sant Joan</h2>
+          <p>Restaurant élégant dans un ancien four à pain, alliant tradition et modernité.</p>
+          <a href="https://forndesantjoan.com/en/" target="_blank" class="btn-resto">Voir plus</a>
+          <a href="https://www.google.fr/maps/place/FORN+de+Sant+Joan/@39.5688909,2.6423829,17z/data=!3m1!4b1!4m6!3m5!1s0x12979244eaaa0429:0x3c4db6eee7f274c7!8m2!3d39.5688868!4d2.6449578!16s%2Fg%2F11fw5zsszd?entry=ttu&g_ep=EgoyMDI1MDYwMS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank" class="btn-resto">Y aller !</a>
+        </div>
+        <div class="restaurant-card">
+          <img src="../img/resto/resto10.jpg" alt="Restaurant 1" />
+          <div class="stars">
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star empty">☆</span>
+          </div>
+          <h2>Sa Bodegueta</h2>
+          <p>Taverne historique spécialisée dans les plats typiques majorquins.</p>
+          <a href="https://mapstr.com/place/4MyYqhRDavg/sa-bodegueta-palma-restaurant-mediteranneen-tapas-spanish"
+            target="_blank" class="btn-resto">Voir plus</a>
+          <a href="https://www.google.fr/maps/place/Sa+Bodegueta/@39.5692332,2.6487072,17z/data=!3m1!4b1!4m6!3m5!1s0x1297924e33242a6f:0x6f6282d89f6a9805!8m2!3d39.5692291!4d2.6512821!16s%2Fg%2F1tf8jfrh?entry=ttu&g_ep=EgoyMDI1MDYwMS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank" class="btn-resto">Y aller !</a>
+        </div>
+        <div class="restaurant-card">
+          <img src="../img/resto/resto11.jpg" alt="Restaurant 1" />
+          <div class="stars">
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star empty">☆</span>
+          </div>
+          <h2>Izkaya High</h2>
+          <p>Fusion asiatique dans un décor moderne, rooftop et cocktails originaux.</p>
+          <a href="https://izakayamallorca.com/" target="_blank" class="btn-resto">Voir plus</a>
+          <a href="https://www.google.fr/maps/place/IZAKAYA+%7C+High+Japanese+Cuisine/@39.5693284,2.6319431,17z/data=!3m1!4b1!4m6!3m5!1s0x12979266047f2199:0x374ca4a7c1fa6456!8m2!3d39.5693243!4d2.634518!16s%2Fg%2F11dx8_tpdg?entry=ttu&g_ep=EgoyMDI1MDYwMS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank" class="btn-resto">Y aller !</a>
+        </div>
+        <div class="restaurant-card">
+          <img src="../img/resto/resto12.jpg" alt="Restaurant 1" />
+          <div class="stars">
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star full">★</span>
+            <span class="star empty">☆</span>
+          </div>
+          <h2>Beatnik</h2>
+          <p>Restaurant-bar arty et audacieux, cuisine fusion et ambiance musicale décalée.</p>
+          <a href="https://www.beatnikpalma.es/en" target="_blank" class="btn-resto">Voir plus</a>
+          <a href="https://www.google.fr/maps/place/Restaurant+Beatnik+%26+Market+Palma/@39.5694884,2.6426712,17z/data=!3m2!4b1!5s0x12979244c6eea961:0x11f33373dfb0cf3d!4m6!3m5!1s0x12979320fea70905:0xea9c0ecb199b2d55!8m2!3d39.5694843!4d2.6452461!16s%2Fg%2F11h06bjmlk?entry=ttu&g_ep=EgoyMDI1MDYwMS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank" class="btn-resto">Y aller !</a>
+        </div>
+
+      </div>
+    </main>
+    <footer class="footer">
+      © 2025 Palma de Majorque — Tous droits réservés.
+    </footer>
+  </div>
+</body>
+
+</html>

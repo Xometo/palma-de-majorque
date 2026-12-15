@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bienvenue sur le site dédié à Palma de Majorque">
+  <meta name="author" content="Pawlowski Martin">
+  <meta name="keywords" content="Palma, Majorque, tourisme, histoire, gastronomie, album, quizz, contact">
+  <title>Tourisme - Palma de Majorque</title>
+  <link rel="stylesheet" href="../style/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="../img/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+  <div class="main-container">
+    <header class="header-home">
+      <div class="header-left">
+        <img src="../img/logo.png" alt="Logo Palma" class="logo" />
+      </div>
+      <nav class="nav-bar">
+        <a href="../index.html">ACCUEIL</a>
+        <div class="dropdown">
+          <button class="dropbtn">VILLE</button>
+          <div class="dropdown-content">
+            <a href="histoire.html">Histoire</a>
+            <a href="tourisme.html">Tourisme</a>
+            <a href="carte.html">Carte</a>
+          </div>
+        </div>
+        <a href="gastronomie.html">GASTRONOMIE</a>
+        <a href="album.html">ALBUM</a>
+        <a href="quizz.html">QUIZZ</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+      <div class="header-right">
+        <div class="nav-toggle" onclick="document.querySelector('.nav-bar').classList.toggle('active')">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </header>
+
+
+
+
+    <div class="tourisme-container">
+
+      <h2 class="titre-histoire">Tourisme</h2>
+      <div class="separator"></div>
+
+<!--Boutons avec les ancres amenant au différent endroit de la page-->
+      <div class="imgbtn-container-trsm">
+        <div>
+          <a href="#lieux"><img src="../img/tourisme/lieux.png" alt="reportage btn" class="imgbtn"></a>
+          <h2 class="imgbtn-label">Lieux</h2>
+        </div>
+        <div>
+          <a href="#activitee"><img src="../img/tourisme/activitee.png" alt="reportage btn" class="imgbtn"></a>
+          <h2 class="imgbtn-label">Activités</h2>
+        </div>
+        <div>
+          <a href="#evenement"><img src="../img/tourisme/evenement.png" alt="reportage btn" class="imgbtn"></a>
+          <h2 class="imgbtn-label">Événements</h2>
+        </div>
+      </div>
+      <div class="separator"></div>
+      <h2 id="lieux">Lieux incontournables</h2>
+
+      <!-- Section des flashcards pour les lieux -->
+      <section class="flashcard-section">
+        <div class="flashcard">
+          <div class="flashcard-inner">
+            <!--Face visible de la flash card-->
+            <div class="flashcard-front">
+              <!-- Image et titre de la flashcard-->
+              <img src="../img/tourisme/La_Cathedrale_La_Seu.avif " alt="La_Cathedrale_La_Seu">
+              <h3>La Seu</h3>
+            </div>
+            <!--Face cachée de la flash card-->
+            <div class="flashcard-back">
+              <!-- Description de la flashcard-->
+              <p>Impressionnante cathédrale gothique au bord de la mer, célèbre pour ses rosaces géantes et les touches
+                modernistes apportées par Gaudí. Un symbole incontournable de Palma.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flashcard">
+          <div class="flashcard-inner">
+            <div class="flashcard-front">
+              <img src="../img/tourisme/Le_Chateau_de_Bellver.webp" alt="Château de Bellver">
+              <h3>Château de Bellver</h3>
+            </div>
+            <div class="flashcard-back">
+              <p>Un château circulaire unique en Europe offrant une vue panoramique sur Palma.</p>
+            </div>
+          </div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-inner">
+            <div class="flashcard-front">
+              <img src="../img/tourisme/Le_Palais_de_l_Almudaina.jpg" alt="Le Palais de l’Almudaina">
+              <h3>Palais de l’Almudaina</h3>
+            </div>
+            <div class="flashcard-back">
+              <p>Ancien palais royal aux influences musulmanes et gothiques, il surplombe le port de Palma. C’est
+                aujourd’hui une résidence officielle du roi d’Espagne, ouverte aux visiteurs.</p>
+            </div>
+          </div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-inner">
+            <div class="flashcard-front">
+              <img src="../img/tourisme/Les_Bains_Arabes.jpg" alt="Les Bains Arabes">
+              <h3>Les Bains Arabes</h3>
+            </div>
+            <div class="flashcard-back">
+              <p>L’un des rares vestiges de la période islamique à Palma. Ce site paisible, entouré de jardins, offre
+                une immersion dans l’architecture et les rituels de l’époque.</p>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+
+
+
+
+      <div class="separator"></div>
+      <h2 id="activitee">Activités</h2>
+<!-- Section des flashcards pour les activités -->
+      <section class="flashcard-section">
+        <div class="flashcard">
+          <div class="flashcard-inner">
+            <!--Face visible de la flash card-->
+            <div class="flashcard-front">
+              <!-- Image et titre de la flashcard-->
+              <img src="../img/tourisme/Balades..jpg" alt="Balades à vélo ou à pied">
+              <h3>Balades à vélo ou à pied</h3>
+            </div>
+            <!--Face cachée de la flash card-->
+            <div class="flashcard-back">
+              <!-- Description de la flashcard-->
+              <p>Découvrez Palma autrement : le long du front de mer, dans les ruelles de la vieille ville ou au cœur
+                des parcs, à votre rythme, en toute liberté.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flashcard">
+          <div class="flashcard-inner">
+            <div class="flashcard-front">
+              <img src="../img/tourisme/Excursion_bateau.jpg" alt="Excursions en bateau">
+              <h3>Excursions en bateau</h3>
+            </div>
+            <div class="flashcard-back">
+              <p>Partez en mer depuis Palma pour explorer les côtes, les criques isolées ou admirer le coucher du
+                soleil. Des croisières variées, de la détente à l’aventure.</p>
+            </div>
+          </div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-inner">
+            <div class="flashcard-front">
+              <img src="../img/tourisme/plage.jpg" alt="Plages">
+              <h3>Palais de l’Almudaina</h3>
+            </div>
+            <div class="flashcard-back">
+              <p>Palma et ses alentours regorgent de plages : sable fin, eaux turquoise, et soleil toute l’année.
+                Parfait pour se baigner, bronzer ou faire du paddle.</p>
+            </div>
+          </div>
+        </div>
+        <div class="flashcard">
+          <div class="flashcard-inner">
+            <div class="flashcard-front">
+              <img src="../img/tourisme/visiteguidee.jpeg" alt="Visites guidées">
+              <h3>Visites guidées</h3>
+            </div>
+            <div class="flashcard-back">
+              <p>Rejoignez un guide local pour explorer l’histoire de Palma, ses monuments, ses légendes et sa culture.
+                Une expérience enrichissante et captivante.</p>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+
+
+
+
+      <div class="separator"></div>
+      <h2 id="evenement">Événements et fêtes locales</h2>
+<!-- Section des flashcards pour les événements -->
+      <section class="flashcard-section">
+        <div class="flashcard">
+          <div class="flashcard-inner">
+            <!--Face visible de la flash card-->
+            <div class="flashcard-front">
+              <!-- Image et titre de la flashcard-->
+              <img src="../img/tourisme/Sant_Sebastià.jpg" alt="Sant Sebastià (janvier)">
+              <h3>Sant Sebastià (janvier)</h3>
+            </div>
+            <!--Face cachée de la flash card-->
+            <div class="flashcard-back">
+              <!-- Description de la flashcard-->
+              <p>Fête patronale emblématique de Palma, avec concerts en plein air, feux de joie dans les rues et
+                ambiance festive dans toute la ville durant plusieurs jours.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flashcard">
+          <div class="flashcard-inner">
+            <div class="flashcard-front">
+              <img src="../img/tourisme/Fira_del_Ram.jpg" alt="Fira del Ram">
+              <h3>Fira del Ram</h3>
+            </div>
+            <div class="flashcard-back">
+              <p>Grande foire foraine installée au printemps, mêlant attractions, manèges, gourmandises et animations
+                pour tous les âges. Un rendez-vous familial immanquable.</p>
+            </div>
+          </div>
+        </div>
+
+
+      </section>
+
+    </div>
+    <footer class="footer">
+      © 2025 Palma de Majorque — Tous droits réservés.
+    </footer>
+  </div>
+</body>
+
+</html>

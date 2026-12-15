@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bienvenue sur le site dédié à Palma de Majorque">
+  <meta name="author" content="Pawlowski Martin">
+  <meta name="keywords" content="Palma, Majorque, tourisme, histoire, gastronomie, album, quizz, contact">
+  <title>Quiz - Palma de Majorque</title>
+  <link rel="stylesheet" href="../style/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="../img/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+  <section class="quizz-page">
+    <div class="main-container">
+      <header class="header-home">
+        <div class="header-left">
+          <img src="../img/logo.png" alt="Logo Palma" class="logo" />
+        </div>
+
+        <!-- Barre de navigation principale avec un menu déroulant -->
+        <nav class="nav-bar">
+          <a href="../index.html">ACCUEIL</a>
+          <div class="dropdown">
+            <button class="dropbtn">VILLE</button>
+            <div class="dropdown-content">
+              <a href="histoire.html">Histoire</a>
+              <a href="tourisme.html">Tourisme</a>
+              <a href="carte.html">Carte</a>
+            </div>
+          </div>
+          <a href="gastronomie.html">GASTRONOMIE</a>
+          <a href="album.html">ALBUM</a>
+          <a href="quizz.html">QUIZZ</a>
+          <a href="contact.html">CONTACT</a>
+        </nav>
+
+        <!-- Icône hamburger pour le menu mobile -->
+        <div class="header-right">
+          <div class="nav-toggle" onclick="document.querySelector('.nav-bar').classList.toggle('active')">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </header>
+
+      <div class="quiz-container">
+        <h2>QUIZZ</h2>
+
+        <div id="quiz">
+
+          <!-- Chaque question est contenue dans un bloc avec une image, un texte et trois choix -->
+          <div class="question-block active" data-correct="La Seu">
+            <img src="../img/quizz/image(3).png" alt="">
+            <!--Question :-->
+            <div class="question-text">1. Quelle est la cathédrale emblématique de Palma de Majorque ?</div>
+            <!--Liste des réponses-->
+            <button class="answer-btn">La Sagrada Familia</button>
+            <button class="answer-btn">La Seu</button>
+            <button class="answer-btn">Santa Maria del Mar</button>
+          </div>
+
+          <div class="question-block" data-correct="Ensaimada">
+            <img src="../img/quizz/image(4).png" alt="">
+            <!--Question :-->
+            <div class="question-text">2. Quel plat typique de Majorque est une viennoiserie en spirale ?</div>
+            <!--Liste des réponses-->
+            <button class="answer-btn">Pa amb oli</button>
+            <button class="answer-btn">Tarta de Santiago</button>
+            <button class="answer-btn">Ensaimada</button>
+          </div>
+
+          <div class="question-block" data-correct="Gaudí">
+            <img src="../img/quizz/image(2).png" alt="">
+            <!--Question :-->
+            <div class="question-text">3. Quel artiste a contribué à la rénovation d’une chapelle ?</div>
+            <!--Liste des réponses-->
+            <button class="answer-btn">Picasso</button>
+            <button class="answer-btn">Gaudí</button>
+            <button class="answer-btn">Dalí</button>
+          </div>
+
+          <div class="question-block" data-correct="Mercat de l’Olivar">
+            <img src="../img/quizz/image(1).png" alt="">
+            <!--Question :-->
+            <div class="question-text">4. Quel est le marché couvert emblématique de Palma ?</div>
+            <!--Liste des réponses-->
+            <button class="answer-btn">Mercat de l’Olivar</button>
+            <button class="answer-btn">Mercado de Triana</button>
+            <button class="answer-btn">Mercat de la Boqueria</button>
+          </div>
+
+          <div class="question-block" data-correct="Catalan">
+            <img src="../img/quizz/image.png" alt="">
+            <!--Question :-->
+            <div class="question-text">5. Quelle langue est couramment parlée à Palma ?</div>
+            <!--Liste des réponses-->
+            <button class="answer-btn">Basque</button>
+            <button class="answer-btn">Catalan</button>
+            <button class="answer-btn">Galicien</button>
+          </div>
+
+        </div>
+
+        <div id="result" class="result-block" style="display:none;"></div>
+      </div>
+
+<!-- Script généré avec l’aide de ChatGPT, puis modifié pour ce projet -->
+      <script src="../script/quizz.js"></script>
+
+      <footer class="footer">
+        <a href="mailto:martin.pawlowski@utt.fr">PAWLOWSKI Martin</a> — © 2025 Palma de Majorque — Tous droits réservés.
+      </footer>
+    </div>
+  </section>
+</body>
+
+</html>

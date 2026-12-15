@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bienvenue sur le site dédié à Palma de Majorque">
+  <meta name="author" content="Pawlowski Martin">
+  <meta name="keywords" content="Palma, Majorque, tourisme, histoire, gastronomie, album, quizz, contact">
+  <title>Carte - Palma de Majorque</title>
+  <link rel="stylesheet" href="../style/style.css" />
+  <link rel="icon" href="../img/favicon.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="main-container">
+
+    <!-- En-tête avec logo et navigation principale -->
+    <header class="header-home">
+      <div class="header-left">
+        <img src="../img/logo.png" alt="Logo Palma" class="logo" />
+      </div>
+
+      <!-- Menu principal avec dropdown pour "VILLE" -->
+      <nav class="nav-bar">
+        <a href="../index.html">ACCUEIL</a>
+        <div class="dropdown">
+          <button class="dropbtn">VILLE</button>
+          <div class="dropdown-content">
+            <a href="histoire.html">Histoire</a>
+            <a href="tourisme.html">Tourisme</a>
+            <a href="carte.html">Carte</a>
+          </div>
+        </div>
+        <a href="gastronomie.html">GASTRONOMIE</a>
+        <a href="album.html">ALBUM</a>
+        <a href="quizz.html">QUIZZ</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+
+      <!-- Menu burger pour version mobile -->
+      <div class="header-right">
+        <div class="nav-toggle" onclick="document.querySelector('.nav-bar').classList.toggle('active')">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Carte interactive avec points cliquables -->
+    <section class="carte-touristique">
+      <h2>Carte interactive de Palma</h2>
+
+      <div class="carte-container">
+        <img src="../img/carte/carte.jpg" alt="Carte de Palma">
+
+        <!-- Chaque point représente un lieu touristique avec coordonnées en % -->
+
+        <!-- CHÂTEAU DE BELLVER -->
+        <div class="point" style="top: 71.5%; left: 3.5%;" data-lieu="Château de Bellver"
+          data-image="../img/carte/Bellver.webp"
+          data-description="Château circulaire unique offrant une vue panoramique sur Palma."></div>
+
+        <!-- PALMA - PALAIS ROYAL DE L'ALMUDAINA -->
+        <div class="point" style="top: 55.8%; left: 58.5%;" data-lieu="Palais Royal de l'Almudaina"
+          data-image="../img/carte/Le Palais de l’Almudaina.jpg"
+          data-description="Ancien palais royal mêlant architecture musulmane et gothique."></div>
+
+        <!-- CATHÉDRALE DE PALMA -->
+        <div class="point" style="top: 56.9%; left: 62.2%;" data-lieu="Cathédrale de Palma"
+          data-image="../img/carte/La_Cathedrale_La_Seu.avif"
+          data-description="Monument emblématique gothique surnommé La Seu."></div>
+
+        <!-- PARC DE LA MAR -->
+        <div class="point" style="top: 64%; left: 61.5%;" data-lieu="Parc de la Mar"
+          data-image="../img/carte/Parc-De-La-Mar.jpg"
+          data-description="Grand espace vert face à la mer, parfait pour se détendre."></div>
+
+        <!-- PASSEIG DEL BORN -->
+        <div class="point" style="top: 42.5%; left: 56.5%;" data-lieu="Passeig del Born"
+          data-image="../img/carte/PASSEIG_DEL_BORN.jpg"
+          data-description="Avenue chic bordée de platanes, boutiques et cafés."></div>
+
+        <!-- LA LLOTJA DE PALMA -->
+        <div class="point" style="top: 50.6%; left: 52%;" data-lieu="La Llotja de Palma"
+          data-image="../img/carte/LA_LLOTJA_DE_PALMA.jpg"
+          data-description="Ancienne bourse maritime gothique aujourd’hui espace culturel."></div>
+
+        <!-- LA RAMBLA -->
+        <div class="point" style="top: 28%; left: 62.6%;" data-lieu="La Rambla" data-image="../img/carte/LA_RAMBLA.jpg"
+          data-description="Promenade arborée célèbre pour ses fleuristes."></div>
+
+        <!-- PLAÇA MAJOR -->
+        <div class="point" style="top: 37.5%; left: 66%;" data-lieu="Plaça Major"
+          data-image="../img/carte/plaza-mayor-palma.jpg"
+          data-description="Place centrale animée, entourée de boutiques et restaurants."></div>
+
+        <!-- COUVENT SAN FRANCISCO -->
+        <div class="point" style="top: 50%; left: 70%;" data-lieu="Couvent San Francisco"
+          data-image="../img/carte/COUVENT_SAN_FRANCISCO.jpg"
+          data-description="Monastère historique avec un cloître paisible et une façade gothique."></div>
+
+        <!-- Infobox affichée au survol d’un point -->
+        <div class="info-box" id="infoBox">
+          <img id="infoImage" src="a" alt="Lieu">
+          <div class="info-text">
+            <h3 id="infoTitle">a</h3>
+            <p id="infoDesc">a</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Script généré avec l’aide de ChatGPT, puis modifié pour ce projet -->
+    <script src="../script/carte.js"></script>
+
+    <footer class="footer">
+      <a href="mailto:martin.pawlowski@utt.fr">PAWLOWSKI Martin</a> — © 2025 Palma de Majorque — Tous droits réservés.
+    </footer>
+  </div>
+</body>
+
+</html>
